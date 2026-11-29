@@ -3,15 +3,6 @@
 source /usr/share/yunohost/helpers
 
 #=================================================
-# REMOVE DEPENDENCIES
-#=================================================
-ynh_script_progression "Removing dependencies..."
-
-# Remove metapackage and its dependencies
-
-npm uninstall -g coffeescript
-
-#=================================================
 # REMOVE MULTIMEDIA SYMBOLIC LINK
 #=================================================
 ynh_script_progression "Removing Game folder..."

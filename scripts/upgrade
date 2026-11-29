@@ -47,7 +47,7 @@ chmod +x $install_dir/indexer
 ynh_script_progression "Upgrading dependencies..."
 
 # Define and install dependencies
-npm install -g coffeescript@2.7.1
+ynh_hide_warnings npm install --prefix="$install_dir" --no-save coffeescript@2.7.1
 
 #=================================================
 #SETTING MULTIMEDIA DIRECTORY

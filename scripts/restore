@@ -27,17 +27,6 @@ ynh_script_progression "Restoring the app main directory..."
 ynh_restore "$install_dir"
 
 #=================================================
-# SPECIFIC RESTORATION
-#=================================================
-# REINSTALL DEPENDENCIES
-#=================================================
-ynh_script_progression "Reinstalling dependencies..."
-
-# Define and install dependencies
-
-npm install -g coffeescript@2.7.1
-
-#=================================================
 #SETTING MULTIMEDIA DIRECTORY
 #=================================================
 ynh_script_progression "Setting up Multimedia directory..."
