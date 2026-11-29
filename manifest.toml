@@ -7,7 +7,7 @@ name = "Retroarch Web Player"
 description.en = "Emulate videogames system and play videogames through your web browser"
 description.fr = "Emulez des consoles de jeux et jouer à ces jeux vidéos dans votre explorateur web"
 
-version = "1.22.2~ynh1"
+version = "1.22.2~ynh2"
 
 maintainers = ["Krakinou"]
 
@@ -67,4 +67,4 @@ ram.runtime = "50M"
     packages = "p7zip"
 
     [resources.nodejs]
-    version = "10"
+    version = "22"
