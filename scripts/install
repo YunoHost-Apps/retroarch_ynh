@@ -91,9 +91,9 @@ chmod 750 $install_dir
 ynh_script_progression "Setup Indexer for content..."
 
 cd $install_dir/assets/frontend/bundle/
-../../../indexer > .index-xhr
+"$install_dir/node_modules/.bin/coffee" ../../../indexer > .index-xhr
 cd $install_dir/assets/cores
-../../indexer > .index-xhr
+"$install_dir/node_modules/.bin/coffee" ../../indexer > .index-xhr
 
 #=================================================
 # END OF SCRIPT
