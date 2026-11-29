@@ -67,4 +67,4 @@ ram.runtime = "50M"
     packages = "p7zip"
 
     [resources.nodejs]
-    version = "10"
+    version = "22"
