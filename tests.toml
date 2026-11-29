@@ -15,4 +15,4 @@ test_format = 1.0
     # -------------------------------
     # Commits to test upgrade from
     # -------------------------------
-    test_upgrade_from.ef1b871.name = "1.22.2~ynh1"
+    test_upgrade_from.365f1fc.name = "1.22.2~ynh2"
