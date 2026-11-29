@@ -32,7 +32,7 @@ chmod +x $install_dir/indexer
 #=================================================
 ynh_script_progression "Installing dependencies..."
 
-npm install -g coffeescript@2.7.1
+ynh_hide_warnings npm install --prefix="$install_dir" --no-save coffeescript@2.7.1
 
 #=================================================
 #SETTING MULTIMEDIA DIRECTORY
@@ -91,9 +91,9 @@ chmod 750 $install_dir
 ynh_script_progression "Setup Indexer for content..."
 
 cd $install_dir/assets/frontend/bundle/
-../../../indexer > .index-xhr
+"$install_dir/node_modules/.bin/coffee" ../../../indexer > .index-xhr
 cd $install_dir/assets/cores
-../../indexer > .index-xhr
+"$install_dir/node_modules/.bin/coffee" ../../indexer > .index-xhr
 
 #=================================================
 # END OF SCRIPT
